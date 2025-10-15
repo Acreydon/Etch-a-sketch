@@ -1,0 +1,13 @@
+div{
+    margin : 5px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-grow: 1;
+}
+br{
+    display: flex;
+    flex-wrap: wrap;
+    
+    flex-basis :100%;
+    height:0;
+}
