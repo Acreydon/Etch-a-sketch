@@ -1,13 +1,30 @@
-div{
-    margin : 5px;
-    display: flex;
-    flex-wrap: wrap;
-    flex-grow: 1;
+:root {
+    --grid-size: 16;
+    --gap-size: 2px; /* Ideális esetben csak kis hézag kell, pl. 2px */
 }
-br{
-    display: flex;
-    flex-wrap: wrap;
+#container{
     
-    flex-basis :100%;
-    height:0;
+    display: flex;
+    flex-wrap: wrap;
+    width : 640px;
+    height:640px;
+    margin:20px auto;
+    gap: var(--gap-size)
+    
 }
+.newDiv{ 
+    width: calc(100% / var(--grid-size) - var(--gap-size)); /* Helyes számítás! */ 
+    height: calc(100% / var(--grid-size) - var(--gap-size)); 
+    background-color: crimson; 
+    border-radius: 5px;
+     border : 5px
+    }
+.brk{
+    flex-basis: 100%;
+}
+#gridSize{
+       display: flex;
+gap: var(--gap-size)
+}
+
+    
